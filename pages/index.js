@@ -53,6 +53,10 @@ export default function Home() {
       {data.showCursor && <Cursor />}
       <Head>
         <title>{data.name}</title>
+        <meta name="description" content={data.aboutpara} />
+        <meta property="og:title" content={data.name} />
+        <meta property="og:description" content={data.aboutpara} />
+        <meta property="og:type" content="website" />
       </Head>
 
       <div className="gradient-circle"></div>
@@ -67,25 +71,25 @@ export default function Home() {
           <div className="mt-5">
             <h1
               ref={textOne}
-              className="w-4/5 p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold mob:w-full laptop:w-4/5 leading-3"
+              className="w-4/5 p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold mob:w-full laptop:w-4/5 leading-tight"
             >
               {data.headerTaglineOne}
             </h1>
             <h1
               ref={textTwo}
-              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-3"
+              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-tight"
             >
               {data.headerTaglineTwo}
             </h1>
             <h1
               ref={textThree}
-              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-3"
+              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-tight"
             >
               {data.headerTaglineThree}
             </h1>
             <h1
               ref={textFour}
-              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-3"
+              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-tight"
             >
               {data.headerTaglineFour}
             </h1>
@@ -105,7 +109,9 @@ export default function Home() {
                 description={project.description}
                 technologies={project.technologies}
                 year={project.year}
-                onClick={() => window.open(project.url)}
+                onClick={() =>
+                  window.open(project.url, "_blank", "noopener,noreferrer")
+                }
               />
             ))}
           </div>

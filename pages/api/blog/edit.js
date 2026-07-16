@@ -1,5 +1,5 @@
 import fs from "fs";
-import { join } from "path";
+import { join, basename } from "path";
 import matter from "gray-matter";
 
 export default function handler(req, res) {
@@ -7,8 +7,9 @@ export default function handler(req, res) {
   if (process.env.NODE_ENV === "development") {
     if (req.method === "POST") {
       const { date, title, tagline, preview, image } = req.body.variables;
-      fs.writeFile(
-        postsfolder + req.body.slug + ".md",
+      const slug = basename(req.body.slug);
+      fs.writeFileSync(
+        join(postsfolder, slug + ".md"),
         matter.stringify(req.body.content, {
           date,
           title,
@@ -16,8 +17,7 @@ export default function handler(req, res) {
           preview,
           image,
         }),
-        "utf-8",
-        (err) => console.log(err)
+        "utf-8"
       );
       res.status(200).json({ status: "DONE" });
     } else {

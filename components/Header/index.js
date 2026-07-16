@@ -42,6 +42,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                       src={`/images/${
                         theme === "dark" ? "moon.svg" : "sun.svg"
                       }`}
+                      alt="Toggle theme"
                     ></img>
                   </Button>
                 )}
@@ -58,6 +59,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                         ? "cancel.svg"
                         : "cancel-white.svg"
                     }`}
+                    alt={open ? "Close menu" : "Open menu"}
                   ></img>
                 </Popover.Button>
               </div>
@@ -155,6 +157,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                 <img
                   className="h-6"
                   src={`/images/${theme === "dark" ? "moon.svg" : "sun.svg"}`}
+                  alt="Toggle theme"
                 ></img>
               </Button>
             )}
@@ -189,6 +192,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                 <img
                   className="h-6"
                   src={`/images/${theme === "dark" ? "moon.svg" : "sun.svg"}`}
+                  alt="Toggle theme"
                 ></img>
               </Button>
             )}

@@ -5,7 +5,12 @@ const WorkCard = ({ img, name, description, technologies, year, onClick }) => {
   return (
     <div
       className="p-2 overflow-hidden rounded-lg laptop:p-4 first:ml-0 link"
+      role="button"
+      tabIndex={0}
       onClick={onClick}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") onClick();
+      }}
     >
       <div
         className="relative h-48 overflow-hidden transition-all duration-300 ease-out rounded-lg mob:h-auto"
@@ -28,7 +33,7 @@ const WorkCard = ({ img, name, description, technologies, year, onClick }) => {
         {description ? description : "Description"}
       </h2>
       <p>{technologies? technologies : "Technologies"} | {year? year : "Year"}</p>
-      <span onClick={onClick}>🔗  {name ? name : "#"}</span>
+      <span>🔗  {name ? name : "#"}</span>
     </div>
   );
 };
