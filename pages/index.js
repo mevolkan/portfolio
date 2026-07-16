@@ -110,7 +110,13 @@ export default function Home() {
                 technologies={project.technologies}
                 year={project.year}
                 onClick={() =>
-                  window.open(project.url, "_blank", "noopener,noreferrer")
+                  window.open(
+                    /^https?:\/\//.test(project.url)
+                      ? project.url
+                      : `https://${project.url}`,
+                    "_blank",
+                    "noopener,noreferrer"
+                  )
                 }
               />
             ))}
