@@ -19,7 +19,11 @@ const ProjectCard = ({ img, name, description, status, onClick }) => {
         <Image
           alt={name}
           className="object-cover w-full h-full transition-all duration-300 ease-out hover:scale-110"
-          src={img?.startsWith("http") ? img : `/images/${img}.png`}
+          src={
+  img?.startsWith("http")
+    ? img
+    : `/${img.replace(/^\/+/, "").replace(/\.png$/, "")}.png`
+}
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
           style={{
