@@ -3,6 +3,7 @@ import Header from "../components/Header";
 import ServiceCard from "../components/ServiceCard";
 import Socials from "../components/Socials";
 import WorkCard from "../components/WorkCard";
+import ProjectCard from "../components/ProjectCard";
 import { useIsomorphicLayoutEffect } from "../utils";
 import { stagger } from "../animations";
 import Footer from "../components/Footer";
@@ -71,25 +72,25 @@ export default function Home() {
           <div className="mt-5">
             <h1
               ref={textOne}
-              className="w-4/5 p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold mob:w-full laptop:w-4/5 leading-tight"
+              className="w-4/5 p-1 text-3xl leading-tight tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold mob:w-full laptop:w-4/5"
             >
               {data.headerTaglineOne}
             </h1>
             <h1
               ref={textTwo}
-              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-tight"
+              className="w-full p-1 text-3xl leading-tight tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5"
             >
               {data.headerTaglineTwo}
             </h1>
             <h1
               ref={textThree}
-              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-tight"
+              className="w-full p-1 text-3xl leading-tight tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5"
             >
               {data.headerTaglineThree}
             </h1>
             <h1
               ref={textFour}
-              className="w-full p-1 text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5 leading-tight"
+              className="w-full p-1 text-3xl leading-tight tablet:text-6xl laptop:text-6xl laptopl:text-8xl tablet:p-2 text-bold laptop:w-4/5"
             >
               {data.headerTaglineFour}
             </h1>
@@ -101,14 +102,39 @@ export default function Home() {
           <h1 className="text-2xl text-bold">Work.</h1>
 
           <div className="grid grid-cols-1 gap-4 mt-5 laptop:mt-10 tablet:grid-cols-3">
-            {data.projects.map((project) => (
+            {data.works.map((work) => (
               <WorkCard
+                key={work.id}
+                img={work.imageSrc}
+                name={work.title}
+                description={work.description}
+                technologies={work.technologies}
+                year={work.year}
+                onClick={() =>
+                  window.open(
+                    /^https?:\/\//.test(work.url)
+                      ? work.url
+                      : `https://${work.url}`,
+                    "_blank",
+                    "noopener,noreferrer"
+                  )
+                }
+              />
+            ))}
+          </div>
+        </div>
+
+          <div className="p-2 mt-10 laptop:mt-30 laptop:p-0" ref={workRef}>
+          <h2 className="text-2xl text-bold">Projects.</h2>
+
+          <div className="grid grid-cols-1 gap-4 mt-5 laptop:mt-10 tablet:grid-cols-3">
+            {data.projects.map((project) => (
+              <ProjectCard
                 key={project.id}
                 img={project.imageSrc}
                 name={project.title}
                 description={project.description}
-                technologies={project.technologies}
-                year={project.year}
+                status={project.status}
                 onClick={() =>
                   window.open(
                     /^https?:\/\//.test(project.url)

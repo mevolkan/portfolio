@@ -29,6 +29,12 @@ const Edit = () => {
   };
 
   // Project Handler
+  const editWork = (workIndex, editWork) => {
+    let copyWork = data.work;
+    copyWork[workIndex] = { ...editWork };
+    setData({ ...data, work: copyWork });
+  };
+
   const editProjects = (projectIndex, editProject) => {
     let copyProjects = data.projects;
     copyProjects[projectIndex] = { ...editProject };
@@ -48,7 +54,26 @@ const Edit = () => {
             "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60",
 
           url: "http://chetanverma.com/",
-          technologies:"Wordpress"
+          technologies: "Wordpress"
+        },
+      ],
+    });
+  };
+
+  const addWork = () => {
+    setData({
+      ...data,
+      works: [
+        ...data.works,
+        {
+          id: uuidv4(),
+          title: "New Work",
+          description: "Web Design & Development",
+          imageSrc:
+            "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60",
+
+          url: "http://chetanverma.com/",
+          technologies: "Wordpress"
         },
       ],
     });
@@ -58,6 +83,12 @@ const Edit = () => {
     let copyProjects = data.projects;
     copyProjects = copyProjects.filter((project) => project.id !== id);
     setData({ ...data, projects: copyProjects });
+  };
+
+  const deleteWork = (id) => {
+    let copyWorks = data.works;
+    copyWorks = copyWorks.filter((project) => project.id !== id);
+    setData({ ...data, works: copyWorks });
   };
 
   // Services Handler
@@ -364,7 +395,7 @@ const Edit = () => {
                     <input
                       value={project.title}
                       onChange={(e) =>
-                        editProjects(index, {
+                        editWork(index, {
                           ...project,
                           title: e.target.value,
                         })
@@ -380,7 +411,7 @@ const Edit = () => {
                     <input
                       value={project.description}
                       onChange={(e) =>
-                        editProjects(index, {
+                        editWork(index, {
                           ...project,
                           description: e.target.value,
                         })
@@ -396,7 +427,7 @@ const Edit = () => {
                     <input
                       value={project.imageSrc}
                       onChange={(e) =>
-                        editProjects(index, {
+                        editWork(index, {
                           ...project,
                           imageSrc: e.target.value,
                         })
@@ -410,7 +441,7 @@ const Edit = () => {
                     <input
                       value={project.url}
                       onChange={(e) =>
-                        editProjects(index, {
+                        editWork(index, {
                           ...project,
                           url: e.target.value,
                         })
@@ -424,7 +455,7 @@ const Edit = () => {
                     <input
                       value={project.year}
                       onChange={(e) =>
-                        editProjects(index, {
+                        editWork(index, {
                           ...project,
                           year: e.target.value,
                         })
@@ -438,7 +469,7 @@ const Edit = () => {
                     <input
                       value={project.technologies}
                       onChange={(e) =>
-                        editProjects(index, {
+                        editWork(index, {
                           ...project,
                           technologies: e.target.value,
                         })
