@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@headlessui/react": "^2.2.10",
+    "@tailwindcss/postcss": "^4.3.3",
     "autoprefixer": "^10.5.4",
     "custom-cursor-react": "^1.0.5",
     "gray-matter": "^4.0.3",
@@ -32,7 +33,7 @@
     "uuid": "^14.0.1"
   },
   "devDependencies": {
-    "eslint": "^9.0.0",
+    "eslint": "^8.0.0",
     "eslint-config-next": "^14.2.29"
   }
 }
