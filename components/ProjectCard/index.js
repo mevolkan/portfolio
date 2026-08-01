@@ -20,10 +20,10 @@ const ProjectCard = ({ img, name, description, status, onClick }) => {
           alt={name}
           className="object-cover w-full h-full transition-all duration-300 ease-out hover:scale-110"
           src={
-  img?.startsWith("http")
-    ? img
-    : `/${img.replace(/^\/+/, "").replace(/\.png$/, "")}.png`
-}
+            img?.startsWith("http")
+              ? img
+              : `/images/${img}.png`
+          }
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
           style={{
@@ -36,7 +36,7 @@ const ProjectCard = ({ img, name, description, status, onClick }) => {
       <h2 className="text-xl opacity-50">
         {description ? description : "Description"}
       </h2>
-      <p>{status? status : "Status"}</p>
+      <p>{status ? status : "Status"}</p>
       <span>🔗  {name ? name : "#"}</span>
     </div>
   );

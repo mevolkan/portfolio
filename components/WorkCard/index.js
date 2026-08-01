@@ -20,10 +20,10 @@ const WorkCard = ({ img, name, description, technologies, year, onClick }) => {
           alt={name}
           className="object-cover w-full h-full transition-all duration-300 ease-out hover:scale-110"
           src={
-  img?.startsWith("http")
-    ? img
-    : `/${img.replace(/^\/+/, "").replace(/\.png$/, "")}.png`
-}
+            img?.startsWith("http")
+              ? img
+              : `/images/${img}.png`
+          }
           fill
           sizes="(max-width: 768px) 100vw, 33vw"
           style={{
@@ -36,7 +36,7 @@ const WorkCard = ({ img, name, description, technologies, year, onClick }) => {
       <h2 className="text-xl opacity-50">
         {description ? description : "Description"}
       </h2>
-      <p>{technologies? technologies : "Technologies"} | {year? year : "Year"}</p>
+      <p>{technologies ? technologies : "Technologies"} | {year ? year : "Year"}</p>
       <span>🔗  {name ? name : "#"}</span>
     </div>
   );
