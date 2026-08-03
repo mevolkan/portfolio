@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useCallback } from "react";
 import Image from "next/image";
 import { resolveImage } from "../../utils/projects";
 
@@ -9,11 +9,16 @@ const ImageLightbox = ({ isOpen, onClose, images, initialIndex = 0 }) => {
     if (isOpen) setIndex(initialIndex);
   }, [isOpen, initialIndex]);
 
-  const handleKey = (e) => {
-    if (e.key === "Escape") onClose();
-    if (e.key === "ArrowRight") setIndex((i) => (i + 1) % images.length);
-    if (e.key === "ArrowLeft") setIndex((i) => (i - 1 + images.length) % images.length);
-  };
+  const handleKey = useCallback(
+    (e) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowRight")
+        setIndex((i) => (i + 1) % images.length);
+      if (e.key === "ArrowLeft")
+        setIndex((i) => (i - 1 + images.length) % images.length);
+    },
+    [onClose, images.length]
+  );
 
   useEffect(() => {
     if (!isOpen) return;

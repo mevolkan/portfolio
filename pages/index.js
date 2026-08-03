@@ -155,9 +155,17 @@ export default function Home() {
           <div className="grid grid-cols-1 gap-6 mt-5 tablet:m-10 laptop:grid-cols-2">
             {data.services.map((service, index) => (
               <ServiceCard
-                key={index}
+                key={service.id || index}
                 name={service.title}
                 description={service.description}
+                showCta={true}
+                ctaText="Get in touch"
+                onCta={() => {
+                  document
+                    .getElementById("contact")
+                    ?.scrollIntoView({ behavior: "smooth" });
+                  window.dispatchEvent(new CustomEvent("open-contact-form"));
+                }}
               />
             ))}
           </div>
