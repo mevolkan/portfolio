@@ -38,7 +38,11 @@
             "imageSrc": "artcaffe",
             "url": "https://web.archive.org/web/20220123115438/https://artcaffemarket.co.ke/",
             "technologies": "Wordpress, Woocommerce",
-            "year": "2020"
+            "year": "2020",
+            "slug": "artcaffe-market",
+            "gallery": [
+                "artcaffe"
+            ]
         },
         {
             "id": "fed1ddcb-b692-4b6e-85eb-1b509d3b9a29",
@@ -47,7 +51,11 @@
             "imageSrc": "impactreport22",
             "url": "https://conserveglobal.earth/impactreport2022/",
             "technologies": "Wordpress",
-            "year": "2023"
+            "year": "2023",
+            "slug": "conserve-global-impact-report-2022",
+            "gallery": [
+                "impactreport22"
+            ]
         },
         {
             "id": "b5b35e3d-168b-4580-bfe2-922fee2eb9f9",
@@ -56,7 +64,11 @@
             "imageSrc": "icpac",
             "url": "icpac.net",
             "technologies": "Tailwind CSS",
-            "year": "2018"
+            "year": "2018",
+            "slug": "icpac",
+            "gallery": [
+                "icpac"
+            ]
         },
         {
             "id": "7545df3a-60b8-421a-a661-806e7fc9632f",
@@ -65,7 +77,11 @@
             "imageSrc": "cickenya",
             "url": "https://cic.co.ke/",
             "technologies": "Wordpress",
-            "year": "2021"
+            "year": "2021",
+            "slug": "cic",
+            "gallery": [
+                "cickenya"
+            ]
         },
         {
             "id": "fe727695-8649-4803-8bc4-b26d31e04e97",
@@ -74,7 +90,11 @@
             "imageSrc": "cicgroup",
             "url": "https://www.cicinsurancegroup.com/",
             "technologies": "Wordpress",
-            "year": "2021"
+            "year": "2021",
+            "slug": "cic-group",
+            "gallery": [
+                "cicgroup"
+            ]
         },
         {
             "id": "776269ab-a03b-4d3d-9026-7ff7565f734b",
@@ -83,7 +103,11 @@
             "imageSrc": "unionpay",
             "url": "https://web.archive.org/web/20191228201456/https://unionpay.sbmbank.co.ke/",
             "technologies": "Wordpress",
-            "year": "2019"
+            "year": "2019",
+            "slug": "sbm-union-pay",
+            "gallery": [
+                "unionpay"
+            ]
         },
         {
             "id": "b3a3ba3f-f6b7-4c90-9527-1b48ea8a9a08",
@@ -92,7 +116,11 @@
             "imageSrc": "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60",
             "url": "https://web.archive.org/web/20221206113417/https://www.pngme.com/",
             "technologies": "React, Contentful, Storybook, Tailwind",
-            "year": "2022"
+            "year": "2022",
+            "slug": "pngme",
+            "gallery": [
+                "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60"
+            ]
         },
         {
             "id": "d94fa1fd-793e-42df-8b62-1bda4d05bd07",
@@ -101,7 +129,11 @@
             "imageSrc": "redss",
             "url": "https://www.regionaldss.org/",
             "technologies": "Wordpress",
-            "year": "2017"
+            "year": "2017",
+            "slug": "redss",
+            "gallery": [
+                "redss"
+            ]
         },
         {
             "id": "6afcf5dc-552c-452e-9c04-31b6f2fe0314",
@@ -110,7 +142,11 @@
             "imageSrc": "nakuru",
             "url": "https://nakurudashboard-test.vercel.app/",
             "technologies": "NextJs, Supabase, Leaflet, Tailwind",
-            "year": "2024"
+            "year": "2024",
+            "slug": "nakuru-dashboard",
+            "gallery": [
+                "nakuru"
+            ]
         },
         {
             "id": "71a174a9-35af-4ecd-b671-926ff229c613",
@@ -119,7 +155,11 @@
             "imageSrc": "karibucamps",
             "url": "https://karibucamps.com/",
             "technologies": "Wordpress",
-            "year": "2023"
+            "year": "2023",
+            "slug": "karibu-camps",
+            "gallery": [
+                "karibucamps"
+            ]
         },
         {
             "id": "d7d437f6-53e7-4eaa-9ccc-82557d40de65",
@@ -128,7 +168,11 @@
             "imageSrc": "chajigo",
             "url": "https://chajigo.com/",
             "technologies": "Wordpress",
-            "year": "2024"
+            "year": "2024",
+            "slug": "chajigo",
+            "gallery": [
+                "chajigo"
+            ]
         },
         {
             "id": "50e9b98e-0fba-4ab6-994e-504055026fae",
@@ -137,7 +181,11 @@
             "imageSrc": "javabuylocal",
             "url": "https://javahouseafrica.com/JavaHouseBuyLocal/",
             "technologies": "Tailwind, PHP",
-            "year": "2024"
+            "year": "2024",
+            "slug": "java-buy-local",
+            "gallery": [
+                "javabuylocal"
+            ]
         },
         {
             "id": "04736dcf-1e8a-4652-978a-65793ff18223",
@@ -146,7 +194,11 @@
             "imageSrc": "javahousegroup",
             "url": "https://javahousegroup.com",
             "technologies": "Wordpress",
-            "year": "2024"
+            "year": "2024",
+            "slug": "java-house-group",
+            "gallery": [
+                "javahousegroup"
+            ]
         },
         {
             "id": "25757e4c-3430-4d7e-84cc-ffe87e27b618",
@@ -155,7 +207,11 @@
             "imageSrc": "javahouse",
             "url": "https://javahouseafrica.com/",
             "technologies": "Wordpress, PHP",
-            "year": "2024"
+            "year": "2024",
+            "slug": "java-house",
+            "gallery": [
+                "javahouse"
+            ]
         },
         {
             "id": "94a93d08-0953-4d4d-af87-ed48498e84b0",
@@ -164,7 +220,11 @@
             "imageSrc": "shuga",
             "url": "https://shuga.global/",
             "technologies": "Wordpress",
-            "year": "2026"
+            "year": "2026",
+            "slug": "shuga-global",
+            "gallery": [
+                "shuga"
+            ]
         },
         {
             "id": "f351c2dc-7b2a-4035-860e-abf372b78360",
@@ -173,7 +233,11 @@
             "imageSrc": "respect",
             "url": "respect.world",
             "technologies": "Wordpress",
-            "year": "2026"
+            "year": "2026",
+            "slug": "respect",
+            "gallery": [
+                "respect"
+            ]
         },
         {
             "id": "7b52a7ee-ae2b-443e-a4e7-6580f061f08b",
@@ -182,7 +246,11 @@
             "imageSrc": "salaam",
             "url": "https://www.banksalaam.com/",
             "technologies": "Wordpress",
-            "year": "2018"
+            "year": "2018",
+            "slug": "salaam-african-bank",
+            "gallery": [
+                "salaam"
+            ]
         },
         {
             "id": "89f75e1a-efbf-45c0-929c-862b7c9fd981",
@@ -191,7 +259,11 @@
             "imageSrc": "tingg",
             "url": "http://tingg.africa/",
             "technologies": "Wordpress",
-            "year": "2022"
+            "year": "2022",
+            "slug": "tingg",
+            "gallery": [
+                "tingg"
+            ]
         },
         {
             "id": "b2da080e-140c-40c0-9aec-902b76cbebfe",
@@ -200,7 +272,11 @@
             "imageSrc": "cellulant",
             "url": "https://web.archive.org/web/20220203190223/https://www.cellulant.io/",
             "technologies": "Wordpress",
-            "year": "2022"
+            "year": "2022",
+            "slug": "cellulant",
+            "gallery": [
+                "cellulant"
+            ]
         }
     ],
     "projects": [
@@ -210,7 +286,12 @@
             "description": "Time tracking your way.",
             "imageSrc": "kronos",
             "url": "https://kronos.volkan.co.ke/",
-            "status": "Alpha Testing"
+            "status": "Alpha Testing",
+            "slug": "khronos",
+            "gallery": [
+                "kronos"
+            ],
+            "technologies": ""
         },
         {
             "id": "2",
@@ -218,7 +299,12 @@
             "description": "Catch and detect your Wordpress Website issues before they become a problem.",
             "imageSrc": "wordguardhq",
             "url": "https://wordguardhq.volkan.co.ke/",
-            "status": "Beta Testing"
+            "status": "Beta Testing",
+            "slug": "word-guard-hq",
+            "gallery": [
+                "wordguardhq"
+            ],
+            "technologies": ""
         }
     ],
     "services": [
@@ -288,5 +374,6 @@
             "AWS",
             "Azure"
         ]
-    }
+    },
+    "siteUrl": "https://nzaro.netlify.app"
 }

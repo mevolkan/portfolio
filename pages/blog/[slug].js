@@ -4,11 +4,11 @@ import { getPostBySlug, getAllPosts } from "../../utils/api";
 import Header from "../../components/Header";
 import ContentSection from "../../components/ContentSection";
 import Footer from "../../components/Footer";
-import Head from "next/head";
 import { useIsomorphicLayoutEffect } from "../../utils";
 import { stagger } from "../../animations";
 import Button from "../../components/Button";
 import BlogEditor from "../../components/BlogEditor";
+import Seo from "../../components/Seo";
 import { useRouter } from "next/router";
 import Cursor from "../../components/Cursor";
 import data from "../../data/portfolio.json";
@@ -19,16 +19,29 @@ const BlogPost = ({ post }) => {
   const textTwo = useRef();
   const router = useRouter();
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description: post.preview,
+    image: post.image,
+    datePublished: post.date,
+  };
+
   useIsomorphicLayoutEffect(() => {
     stagger([textOne.current, textTwo.current], { y: 30 }, { y: 0 });
   }, []);
 
   return (
     <>
-      <Head>
-        <title>{"Blog - " + post.title}</title>
-        <meta name="description" content={post.preview} />
-      </Head>
+      <Seo
+        title={post.title}
+        description={post.preview}
+        path={`/blog/${post.slug}`}
+        image={post.image}
+        type="article"
+        jsonLd={jsonLd}
+      />
       {data.showCursor && <Cursor />}
 
       <div

@@ -1,10 +1,10 @@
-import Head from "next/head";
 import Router, { useRouter } from "next/router";
 import { useEffect, useRef, useState } from "react";
 import { stagger } from "../../animations";
 import Button from "../../components/Button";
 import Cursor from "../../components/Cursor";
 import Header from "../../components/Header";
+import Seo from "../../components/Seo";
 import data from "../../data/portfolio.json";
 import { ISOToDate, useIsomorphicLayoutEffect } from "../../utils";
 import { getAllPosts } from "../../utils/api";
@@ -65,9 +65,11 @@ const Blog = ({ posts }) => {
     showBlog.current && (
       <>
         {data.showCursor && <Cursor />}
-        <Head>
-          <title>Blog</title>
-        </Head>
+        <Seo
+          title="Blog"
+          description="Articles on web development, WordPress, and software engineering by Samuel Nzaro."
+          path="/blog"
+        />
         <div
           className={`container mx-auto mb-10 ${
             data.showCursor && "cursor-none"

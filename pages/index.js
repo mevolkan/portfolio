@@ -7,10 +7,10 @@ import ProjectCard from "../components/ProjectCard";
 import { useIsomorphicLayoutEffect } from "../utils";
 import { stagger } from "../animations";
 import Footer from "../components/Footer";
-import Head from "next/head";
 import Button from "../components/Button";
 import Link from "next/link";
 import Cursor from "../components/Cursor";
+import Seo from "../components/Seo";
 
 // Local Data
 import data from "../data/portfolio.json";
@@ -49,16 +49,28 @@ export default function Home() {
     );
   }, []);
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Samuel Nzaro",
+    jobTitle: "Web Developer",
+    description: data.aboutpara,
+    url: (data.siteUrl || "").replace(/\/$/, ""),
+    sameAs: data.socials
+      .filter((social) => /^https?:\/\//.test(social.link))
+      .map((social) => social.link),
+  };
+
   return (
     <div className={`relative ${data.showCursor && "cursor-none"}`}>
       {data.showCursor && <Cursor />}
-      <Head>
-        <title>{data.name}</title>
-        <meta name="description" content={data.aboutpara} />
-        <meta property="og:title" content={data.name} />
-        <meta property="og:description" content={data.aboutpara} />
-        <meta property="og:type" content="website" />
-      </Head>
+      <Seo
+        title={`${data.name} — Web Developer & Software Engineer`}
+        description={data.aboutpara}
+        path="/"
+        image="/images/artcaffe.png"
+        jsonLd={jsonLd}
+      />
 
       <div className="gradient-circle"></div>
       <div className="gradient-circle-bottom"></div>
@@ -99,7 +111,12 @@ export default function Home() {
           <Socials className="mt-2 laptop:mt-5" />
         </div>
         <div className="p-2 mt-10 laptop:mt-30 laptop:p-0" ref={workRef}>
-          <h1 className="text-2xl text-bold">Work.</h1>
+          <div className="flex items-center justify-between">
+            <h1 className="text-2xl text-bold">Work.</h1>
+            <Link href="/works" legacyBehavior>
+              <a className="text-sm opacity-50 link">View all →</a>
+            </Link>
+          </div>
 
           <div className="grid grid-cols-1 gap-4 mt-5 laptop:mt-10 tablet:grid-cols-3">
             {data.works.map((work) => (
@@ -110,15 +127,7 @@ export default function Home() {
                 description={work.description}
                 technologies={work.technologies}
                 year={work.year}
-                onClick={() =>
-                  window.open(
-                    /^https?:\/\//.test(work.url)
-                      ? work.url
-                      : `https://${work.url}`,
-                    "_blank",
-                    "noopener,noreferrer"
-                  )
-                }
+                href={`/works/${work.slug}`}
               />
             ))}
           </div>
@@ -135,15 +144,7 @@ export default function Home() {
                 name={project.title}
                 description={project.description}
                 status={project.status}
-                onClick={() =>
-                  window.open(
-                    /^https?:\/\//.test(project.url)
-                      ? project.url
-                      : `https://${project.url}`,
-                    "_blank",
-                    "noopener,noreferrer"
-                  )
-                }
+                href={`/projects/${project.slug}`}
               />
             ))}
           </div>

@@ -5,6 +5,7 @@ import Header from "../components/Header";
 import ProjectResume from "../components/ProjectResume";
 import Socials from "../components/Socials";
 import Button from "../components/Button";
+import Seo from "../components/Seo";
 import { useTheme } from "next-themes";
 // Data
 import data from "../data/portfolio.json";
@@ -23,6 +24,11 @@ const Resume = () => {
   }, [router, showResume]);
   return (
     <>
+      <Seo
+        title="Resume"
+        description={`${resume.tagline} ${resume.description}`}
+        path="/resume"
+      />
       {process.env.NODE_ENV === "development" && (
         <div className="fixed bottom-6 right-6">
           <Button onClick={() => router.push("/edit")} type={"primary"}>
