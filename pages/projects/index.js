@@ -65,7 +65,7 @@ const Projects = () => {
     <>
       <Seo
         title="Work & Projects"
-        description={`Selected client work and personal projects by ${data.name}, a web developer based in Nairobi, Kenya.`}
+        description={`Selected client work and personal projects by ${data.name}, a software engineer based in Nairobi, Kenya.`}
         path="/projects"
       />
       {data.showCursor && <Cursor />}
@@ -76,7 +76,7 @@ const Projects = () => {
             Work & Projects.
           </h1>
           <p className="mt-2 text-xl opacity-50 laptop:text-2xl">
-            Selected client work and personal projects in web design & development.
+            Selected client work and personal projects in web design, development & engineering.
           </p>
 
           {renderCards(

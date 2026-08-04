@@ -7,7 +7,9 @@ export function resolveImage(src) {
 }
 
 export function getAllWorks() {
-  return (data.works || []).map((work) => ({ type: "work", ...work }));
+  return (data.works || [])
+    .map((work) => ({ type: "work", ...work }))
+    .sort((a, b) => (Number(b.year) || 0) - (Number(a.year) || 0));
 }
 
 export function getAllPersonalProjects() {

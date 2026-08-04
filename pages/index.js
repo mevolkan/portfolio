@@ -2,8 +2,8 @@ import { useRef } from "react";
 import Header from "../components/Header";
 import ServiceCard from "../components/ServiceCard";
 import Socials from "../components/Socials";
-import WorkCard from "../components/WorkCard";
 import ProjectCard from "../components/ProjectCard";
+import WorkCarousel from "../components/WorkCarousel";
 import { useIsomorphicLayoutEffect } from "../utils";
 import { stagger } from "../animations";
 import Footer from "../components/Footer";
@@ -11,6 +11,7 @@ import Button from "../components/Button";
 import Link from "next/link";
 import Cursor from "../components/Cursor";
 import Seo from "../components/Seo";
+import { getAllWorks } from "../utils/projects";
 
 // Local Data
 import data from "../data/portfolio.json";
@@ -53,7 +54,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "Person",
     name: "Samuel Nzaro",
-    jobTitle: "Web Developer",
+    jobTitle: "Software Engineer",
     description: data.aboutpara,
     url: (data.siteUrl || "").replace(/\/$/, ""),
     sameAs: data.socials
@@ -65,7 +66,7 @@ export default function Home() {
     <div className={`relative ${data.showCursor && "cursor-none"}`}>
       {data.showCursor && <Cursor />}
       <Seo
-        title={`${data.name} — Web Developer & Software Engineer`}
+        title={`${data.name} — Software Engineer`}
         description={data.aboutpara}
         path="/"
         image="/images/artcaffe.png"
@@ -118,18 +119,8 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 mt-5 laptop:mt-10 tablet:grid-cols-3">
-            {data.works.map((work) => (
-              <WorkCard
-                key={work.id}
-                img={work.imageSrc}
-                name={work.title}
-                description={work.description}
-                technologies={work.technologies}
-                year={work.year}
-                href={`/works/${work.slug}`}
-              />
-            ))}
+          <div className="mt-5 laptop:mt-10">
+            <WorkCarousel works={getAllWorks()} />
           </div>
         </div>
 
@@ -152,7 +143,7 @@ export default function Home() {
 
         <div className="p-2 mt-10 laptop:mt-30 laptop:p-0">
           <h1 className="text-2xl tablet:m-10 text-bold">Services.</h1>
-          <div className="grid grid-cols-1 gap-6 mt-5 tablet:m-10 laptop:grid-cols-2">
+          <div className="grid grid-cols-1 gap-6 mt-5 tablet:m-10 tablet:grid-cols-2 laptop:grid-cols-3">
             {data.services.map((service, index) => (
               <ServiceCard
                 key={service.id || index}
