@@ -30,9 +30,9 @@ const Edit = () => {
 
   // Project Handler
   const editWork = (workIndex, editWork) => {
-    let copyWork = data.work;
+    let copyWork = data.works;
     copyWork[workIndex] = { ...editWork };
-    setData({ ...data, work: copyWork });
+    setData({ ...data, works: copyWork });
   };
 
   const editProjects = (projectIndex, editProject) => {
@@ -73,7 +73,11 @@ const Edit = () => {
             "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60",
 
           url: "http://chetanverma.com/",
-          technologies: "Wordpress"
+          technologies: "Wordpress",
+          year: "",
+          slug: "",
+          tags: [],
+          summary: ""
         },
       ],
     });
@@ -205,6 +209,12 @@ const Edit = () => {
               type={currentTabs === "PROJECTS" && "primary"}
             >
               Projects
+            </Button>
+            <Button
+              onClick={() => setCurrentTabs("WORKS")}
+              type={currentTabs === "WORKS" && "primary"}
+            >
+              Works
             </Button>
             <Button
               onClick={() => setCurrentTabs("SERVICES")}
@@ -395,7 +405,7 @@ const Edit = () => {
                     <input
                       value={project.title}
                       onChange={(e) =>
-                        editWork(index, {
+                        editProjects(index, {
                           ...project,
                           title: e.target.value,
                         })
@@ -411,7 +421,7 @@ const Edit = () => {
                     <input
                       value={project.description}
                       onChange={(e) =>
-                        editWork(index, {
+                        editProjects(index, {
                           ...project,
                           description: e.target.value,
                         })
@@ -427,7 +437,7 @@ const Edit = () => {
                     <input
                       value={project.imageSrc}
                       onChange={(e) =>
-                        editWork(index, {
+                        editProjects(index, {
                           ...project,
                           imageSrc: e.target.value,
                         })
@@ -441,7 +451,7 @@ const Edit = () => {
                     <input
                       value={project.url}
                       onChange={(e) =>
-                        editWork(index, {
+                        editProjects(index, {
                           ...project,
                           url: e.target.value,
                         })
@@ -455,7 +465,7 @@ const Edit = () => {
                     <input
                       value={project.year}
                       onChange={(e) =>
-                        editWork(index, {
+                        editProjects(index, {
                           ...project,
                           year: e.target.value,
                         })
@@ -469,7 +479,7 @@ const Edit = () => {
                     <input
                       value={project.technologies}
                       onChange={(e) =>
-                        editWork(index, {
+                        editProjects(index, {
                           ...project,
                           technologies: e.target.value,
                         })
@@ -486,6 +496,166 @@ const Edit = () => {
             <div className="my-10">
               <Button onClick={addProject} type="primary">
                 Add Project +
+              </Button>
+            </div>
+          </>
+        )}
+        {/* WORKS */}
+        {currentTabs === "WORKS" && (
+          <>
+            <div className="mt-10">
+              {data.works.map((work, index) => (
+                <div className="mt-10" key={work.id}>
+                  <div className="flex items-center justify-between">
+                    <h1 className="text-2xl">{work.title}</h1>
+                    <Button
+                      onClick={() => deleteWork(work.id)}
+                      type="primary"
+                    >
+                      Delete
+                    </Button>
+                  </div>
+
+                  <div className="flex items-center mt-5">
+                    <label className="w-1/5 text-lg opacity-50">Title</label>
+                    <input
+                      value={work.title}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          title: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">
+                      Description
+                    </label>
+                    <input
+                      value={work.description}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          description: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">
+                      Image Source
+                    </label>
+                    <input
+                      value={work.imageSrc}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          imageSrc: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">url</label>
+                    <input
+                      value={work.url}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          url: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">year</label>
+                    <input
+                      value={work.year}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          year: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">technologies</label>
+                    <input
+                      value={work.technologies}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          technologies: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">slug</label>
+                    <input
+                      value={work.slug}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          slug: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">tags</label>
+                    <input
+                      value={(work.tags || []).join(", ")}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          tags: e.target.value
+                            .split(",")
+                            .map((tag) => tag.trim())
+                            .filter(Boolean),
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                      type="text"
+                    ></input>
+                  </div>
+                  <div className="flex items-center mt-2">
+                    <label className="w-1/5 text-lg opacity-50">summary</label>
+                    <textarea
+                      value={work.summary}
+                      onChange={(e) =>
+                        editWork(index, {
+                          ...work,
+                          summary: e.target.value,
+                        })
+                      }
+                      className="w-4/5 p-2 ml-10 border-2 rounded-md shadow-lg"
+                    ></textarea>
+                  </div>
+                  <hr className="my-10"></hr>
+                </div>
+              ))}
+            </div>
+
+            <div className="my-10">
+              <Button onClick={addWork} type="primary">
+                Add Work +
               </Button>
             </div>
           </>
