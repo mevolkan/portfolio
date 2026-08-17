@@ -37,7 +37,7 @@
             "description": "Design & Development",
             "imageSrc": "artcaffe",
             "url": "https://web.archive.org/web/20220123115438/https://artcaffemarket.co.ke/",
-            "technologies": "Wordpress, Woocommerce",
+            "technologies": "WordPress, Woocommerce",
             "year": "2020",
             "slug": "artcaffe-market",
             "gallery": [
@@ -56,7 +56,7 @@
             "description": "Web Design & Development",
             "imageSrc": "impactreport22",
             "url": "https://conserveglobal.earth/impactreport2022/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2023",
             "slug": "conserve-global-impact-report-2022",
             "gallery": [
@@ -93,7 +93,7 @@
             "description": "Web Design & Development",
             "imageSrc": "cickenya",
             "url": "https://cic.co.ke/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2021",
             "slug": "cic",
             "gallery": [
@@ -111,7 +111,7 @@
             "description": "Web Design & Development",
             "imageSrc": "cicgroup",
             "url": "https://www.cicinsurancegroup.com/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2021",
             "slug": "cic-group",
             "gallery": [
@@ -129,7 +129,7 @@
             "description": "Landing Page Design & Development",
             "imageSrc": "unionpay",
             "url": "https://web.archive.org/web/20191228201456/https://unionpay.sbmbank.co.ke/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2019",
             "slug": "sbm-union-pay",
             "gallery": [
@@ -139,7 +139,7 @@
             "tags": [
                 "Landing Page",
                 "Design",
-                "Wordpress"
+                "WordPress"
             ]
         },
         {
@@ -166,7 +166,7 @@
             "description": "Web Design & Development, Library plugin development, Security hardening",
             "imageSrc": "redss",
             "url": "https://www.regionaldss.org/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2017",
             "slug": "redss",
             "gallery": [
@@ -202,7 +202,7 @@
             "description": "Development",
             "imageSrc": "karibucamps",
             "url": "https://karibucamps.com/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2023",
             "slug": "karibu-camps",
             "gallery": [
@@ -220,7 +220,7 @@
             "description": "Development",
             "imageSrc": "chajigo",
             "url": "https://chajigo.com/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2024",
             "slug": "chajigo",
             "gallery": [
@@ -254,7 +254,7 @@
             "description": "Development",
             "imageSrc": "javahousegroup",
             "url": "https://javahousegroup.com",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2024",
             "slug": "java-house-group",
             "gallery": [
@@ -262,7 +262,7 @@
             ],
             "summary": "Development",
             "tags": [
-                "Wordpress",
+                "WordPress",
                 "Corporate"
             ]
         },
@@ -272,7 +272,7 @@
             "description": "Development",
             "imageSrc": "javahouse",
             "url": "https://javahouseafrica.com/",
-            "technologies": "Wordpress, PHP",
+            "technologies": "WordPress, PHP",
             "year": "2024",
             "slug": "java-house",
             "gallery": [
@@ -280,7 +280,7 @@
             ],
             "summary": "Development",
             "tags": [
-                "Wordpress",
+                "WordPress",
                 "Development"
             ]
         },
@@ -290,7 +290,7 @@
             "description": "Development",
             "imageSrc": "shuga",
             "url": "https://shuga.global/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2026",
             "slug": "shuga-global",
             "gallery": [
@@ -307,7 +307,7 @@
             "description": "Development",
             "imageSrc": "respect",
             "url": "respect.world",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2026",
             "slug": "respect",
             "gallery": [
@@ -325,7 +325,7 @@
             "description": "Development",
             "imageSrc": "salaam",
             "url": "https://www.banksalaam.com/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2018",
             "slug": "salaam-african-bank",
             "gallery": [
@@ -343,7 +343,7 @@
             "description": "Development",
             "imageSrc": "tingg",
             "url": "http://tingg.africa/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2022",
             "slug": "tingg",
             "gallery": [
@@ -361,7 +361,7 @@
             "description": "Development",
             "imageSrc": "cellulant",
             "url": "https://web.archive.org/web/20220203190223/https://www.cellulant.io/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2022",
             "slug": "cellulant",
             "gallery": [
@@ -379,7 +379,7 @@
             "description": "Development",
             "imageSrc": "clever",
             "url": "https://clever.ke/",
-            "technologies": "Wordpress",
+            "technologies": "WordPress",
             "year": "2026",
             "slug": "clever",
             "tags": [],
@@ -404,7 +404,7 @@
         {
             "id": "2",
             "title": "Word Guard HQ",
-            "description": "Catch and detect your Wordpress Website issues before they become a problem.",
+            "description": "Catch and detect your WordPress Website issues before they become a problem.",
             "imageSrc": "wordguardhq",
             "url": "https://wordguardhq.volkan.co.ke/",
             "status": "Beta Testing",
@@ -481,7 +481,7 @@
             "NodeJs",
             "Express",
             "NestJs",
-            "Wordpress",
+            "WordPress",
             "Laravel",
             "Arduino",
             "Tailwind"
