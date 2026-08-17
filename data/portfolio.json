@@ -193,7 +193,8 @@
             "summary": "Built a mapping and UI dashboard for Nakuru using Next.js, Supabase, Leaflet and Tailwind. Turned layered geospatial and resident data into an interactive mapping view for county decision-making.",
             "tags": [
                 "Frontend",
-                "Mapping"
+                "Mapping",
+                "DevOps"
             ]
         },
         {
@@ -316,7 +317,8 @@
             "summary": "Developed the WordPress website for the Respect brand, prioritising sharp storytelling and polished responsive layouts.",
             "tags": [
                 "WordPress",
-                "Corporate"
+                "Corporate",
+                "DevOps"
             ]
         },
         {
