@@ -1,1 +1,498 @@
-{"name":"Nzaro","headerTaglineOne":"Hello 👋","headerTaglineTwo":"I'm Samuel Nzaro","headerTaglineThree":"Software Engineer","headerTaglineFour":" based in Nairobi, Kenya.","showCursor":true,"showBlog":true,"darkMode":true,"showResume":true,"socials":[{"id":"1","title":"Github","link":"https://github.com/mevolkan"},{"id":"2","title":"LinkedIn","link":"https://www.linkedin.com/in/nzaro/"},{"id":"3","title":"Blog","link":"https://nzaro.netlify.app/blog"},{"id":"4","title":"Email","link":"mailto:nzaro19@gmail.com"}],"works":[{"id":"6","title":"Artcaffe Market","description":"Design & Development","imageSrc":"artcaffe","url":"https://web.archive.org/web/20220123115438/https://artcaffemarket.co.ke/","technologies":"Wordpress, Woocommerce","year":"2020","slug":"artcaffe-market","gallery":["artcaffe"],"summary":"Designed and built the e-commerce storefront for Artcaffe Market on WooCommerce. Focused on a fast, mobile-first shopping experience — product catalogue, cart and checkout flows — themed to match a national coffee retail brand.","tags":["WordPress","E-Commerce","Design"]},{"id":"fed1ddcb-b692-4b6e-85eb-1b509d3b9a29","title":"Conserve Global Impact Report 2022","description":"Web Design & Development","imageSrc":"impactreport22","url":"https://conserveglobal.earth/impactreport2022/","technologies":"Wordpress","year":"2023","slug":"conserve-global-impact-report-2022","gallery":["impactreport22"],"summary":"Translated a dense annual impact report into a story-driven WordPress microsite. Emphasised clear information hierarchy, data-driven storytelling and layouts that read well on every screen while keeping the brand's editorial feel.","tags":["WordPress","Design","Landing page"]},{"id":"b5b35e3d-168b-4580-bfe2-922fee2eb9f9","title":"ICPAC","description":"Frontend Design & Development","imageSrc":"icpac","url":"icpac.net","technologies":"Tailwind CSS","year":"2018","slug":"icpac","gallery":["icpac"],"summary":"Led front-end design and development for the IGAD Climate Prediction and Applications Centre. Focused on accessible, structured layouts on Tailwind CSS so time-sensitive climate information could be scanned quickly by regional stakeholders.","tags":["Frontend","Design"]},{"id":"7545df3a-60b8-421a-a661-806e7fc9632f","title":"CIC","description":"Web Design & Development","imageSrc":"cickenya","url":"https://cic.co.ke/","technologies":"Wordpress","year":"2021","slug":"cic","gallery":["cickenya"],"summary":"Designed and developed the corporate website for CIC Insurance (Kenya) on WordPress. Restructured information architecture and built a maintainable build that supports a large, evergreen content library.","tags":["WordPress","Corporate"]},{"id":"fe727695-8649-4803-8bc4-b26d31e04e97","title":"CIC Group","description":"Web Design & Development","imageSrc":"cicgroup","url":"https://www.cicinsurancegroup.com/","technologies":"Wordpress","year":"2021","slug":"cic-group","gallery":["cicgroup"],"summary":"Built the group-level corporate site for the CIC Insurance Group. Established a consistent design system and component-driven WordPress theme across the wider group's digital presence.","tags":["WordPress","Corporate"]},{"id":"776269ab-a03b-4d3d-9026-7ff7565f734b","title":"SBM Union Pay","description":"Landing Page Design & Development","imageSrc":"unionpay","url":"https://web.archive.org/web/20191228201456/https://unionpay.sbmbank.co.ke/","technologies":"Wordpress","year":"2019","slug":"sbm-union-pay","gallery":["unionpay"],"summary":"Shipped a focused landing page for SBM Bank's UnionPay card campaign. A single, conversion-driven page integrating card benefits and sign-up CTAs, built to launch fast and perform on marketing channels.","tags":["Landing Page","Design","Wordpress"]},{"id":"b3a3ba3f-f6b7-4c90-9527-1b48ea8a9a08","title":"PNGME","description":"Web Design & Development, CRM forms Intergration, Contentful Blogs","imageSrc":"https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60","url":"https://web.archive.org/web/20221206113417/https://www.pngme.com/","technologies":"React, Contentful, Storybook, Tailwind","year":"2022","slug":"pngme","gallery":["https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60"],"summary":"Worked across a SaaS product's marketing and integrations for PNGME — from Contentful-powered documentation and blogs to storybook-driven UI components in React and Tailwind. Covered web design and development plus CRM form integrations.","tags":["Frontend","Design"]},{"id":"d94fa1fd-793e-42df-8b62-1bda4d05bd07","title":"ReDSS","description":"Web Design & Development, Library plugin development, Security hardening","imageSrc":"redss","url":"https://www.regionaldss.org/","technologies":"Wordpress","year":"2017","slug":"redss","gallery":["redss"],"summary":"Designed and developed the regional website for ReDSS, including bespoke library plugin development and security hardening. Emphasised fast content management and a stable, well-maintained WordPress foundation.","tags":["WordPress","NGO"]},{"id":"6afcf5dc-552c-452e-9c04-31b6f2fe0314","title":"Nakuru Dashboard","description":"Mapping and UI Development","imageSrc":"nakuru","url":"https://nakurudashboard-test.vercel.app/","technologies":"NextJs, Supabase, Leaflet, Tailwind","year":"2024","slug":"nakuru-dashboard","gallery":["nakuru"],"summary":"Built a mapping and UI dashboard for Nakuru using Next.js, Supabase, Leaflet and Tailwind. Turned layered geospatial and resident data into an interactive mapping view for county decision-making.","tags":["Frontend","Mapping"]},{"id":"71a174a9-35af-4ecd-b671-926ff229c613","title":"Karibu Camps","description":"Development","imageSrc":"karibucamps","url":"https://karibucamps.com/","technologies":"Wordpress","year":"2023","slug":"karibu-camps","gallery":["karibucamps"],"summary":"Developed a WordPress site for Karibu Camps showcasing safari and camp offerings. Focused on strong imagery, clear booking CTAs and reliable performance across slow connections.","tags":["WordPress","Tours & Travels"]},{"id":"d7d437f6-53e7-4eaa-9ccc-82557d40de65","title":"Chajigo","description":"Development","imageSrc":"chajigo","url":"https://chajigo.com/","technologies":"Wordpress","year":"2024","slug":"chajigo","gallery":["chajigo"],"summary":"Developed the Chajigo e-commerce site on WordPress/WooCommerce. Set up a smooth catalogue-to-checkout flow tailored to its market and built for maintainable storefront growth.","tags":["WordPress"]},{"id":"50e9b98e-0fba-4ab6-994e-504055026fae","title":"Java Buy Local","description":"Landing page development","imageSrc":"javabuylocal","url":"https://javahouseafrica.com/JavaHouseBuyLocal/","technologies":"Tailwind, PHP","year":"2024","slug":"java-buy-local","gallery":["javabuylocal"],"summary":"Built a Tailwind + PHP landing page for Java House's Buy Local campaign, spotlighting homegrown suppliers with an eye-catching, campaign-specific design.","tags":["Landing Page"]},{"id":"04736dcf-1e8a-4652-978a-65793ff18223","title":"Java House group","description":"Development","imageSrc":"javahousegroup","url":"https://javahousegroup.com","technologies":"Wordpress","year":"2024","slug":"java-house-group","gallery":["javahousegroup"],"summary":"Development","tags":["Wordpress","Corporate"]},{"id":"25757e4c-3430-4d7e-84cc-ffe87e27b618","title":"Java House","description":"Development","imageSrc":"javahouse","url":"https://javahouseafrica.com/","technologies":"Wordpress, PHP","year":"2024","slug":"java-house","gallery":["javahouse"],"summary":"Development","tags":["Wordpress","Development"]},{"id":"94a93d08-0953-4d4d-af87-ed48498e84b0","title":"Shuga Global","description":"Development","imageSrc":"shuga","url":"https://shuga.global/","technologies":"Wordpress","year":"2026","slug":"shuga-global","gallery":["shuga"],"summary":"Built the WordPress site for Shuga Global, conveying its product offering with strong, purposeful design and clean performance-oriented development.","tags":["WordPress"]},{"id":"f351c2dc-7b2a-4035-860e-abf372b78360","title":"Respect","description":"Development","imageSrc":"respect","url":"respect.world","technologies":"Wordpress","year":"2026","slug":"respect","gallery":["respect"],"summary":"Developed the WordPress website for the Respect brand, prioritising sharp storytelling and polished responsive layouts.","tags":["WordPress","Corporate"]},{"id":"7b52a7ee-ae2b-443e-a4e7-6580f061f08b","title":"Salaam African Bank","description":"Development","imageSrc":"salaam","url":"https://www.banksalaam.com/","technologies":"Wordpress","year":"2018","slug":"salaam-african-bank","gallery":["salaam"],"summary":"Developed the website for Salaam African Bank, restructuring content across German and African audiences into a clear institutional presence.","tags":["WordPress","Corporate"]},{"id":"89f75e1a-efbf-45c0-929c-862b7c9fd981","title":"Tingg","description":"Development","imageSrc":"tingg","url":"http://tingg.africa/","technologies":"Wordpress","year":"2022","slug":"tingg","gallery":["tingg"],"summary":"Worked on the WordPress site for Tingg — presenting an African payments platform with clear product messaging and a design tuned for trust and conversion.","tags":["WordPress","Fintech"]},{"id":"b2da080e-140c-40c0-9aec-902b76cbebfe","title":"Cellulant","description":"Development","imageSrc":"cellulant","url":"https://web.archive.org/web/20220203190223/https://www.cellulant.io/","technologies":"Wordpress","year":"2022","slug":"cellulant","gallery":["cellulant"],"summary":"Shipped and maintained the WordPress site for African fintech leader Cellulant, keeping messaging and structure aligned with an ambitious, growing brand.","tags":["WordPress","Fintech"]},{"id":"ba06c2b2-2ce7-4739-b16d-d56adc598746","title":"Clever","description":"Development","imageSrc":"clever","url":"https://clever.ke/","technologies":"Wordpress","year":"2026","slug":"clever","tags":[],"summary":""}],"projects":[{"id":"1","title":"Khronos","description":"Time tracking your way.","imageSrc":"kronos","url":"https://kronos.volkan.co.ke/","status":"Alpha Testing","slug":"khronos","gallery":["kronos"],"technologies":"","summary":"Khronos is a personal time-tracking tool in active alpha. It aims to make daily time tracking effortless — capture what you work on and understand where your hours actually go."},{"id":"2","title":"Word Guard HQ","description":"Catch and detect your Wordpress Website issues before they become a problem.","imageSrc":"wordguardhq","url":"https://wordguardhq.volkan.co.ke/","status":"Beta Testing","slug":"word-guard-hq","gallery":["wordguardhq"],"technologies":"","summary":"Word Guard HQ is a beta service that monitors WordPress sites for issues before they become problems. I'm building tooling to catch updates, security and performance regressions early."}],"services":[{"id":"sw-apps-001","title":"Custom Web Applications","description":"Full-stack engineering with TypeScript, React, Node and Laravel — product frontends, APIs, third-party integrations, internal dashboards and database design, built to production and deployed."},{"id":"wp-dev-001","title":"WordPress Development","description":"Custom themes, plugins and WooCommerce stores with clean, maintainable code and performance in mind."},{"id":"wp-care-001","title":"WordPress Care & Recovery","description":"Ongoing updates, performance optimisation, backups and monitoring, plus emergency recovery when things go wrong — malware cleanup, hacked-site restoration and broken-site rescue."},{"id":"sec-001","title":"Security Analyst","description":"Penetration testing, vulnerability assessments, hardening, security audits and malware cleanup for websites and web applications."},{"id":"devops-001","title":"Cloud, DevOps & Data","description":"Cloud infrastructure, deployments and CI/CD on AWS and Azure, plus database setup, migrations and management for the applications I build."}],"aboutpara":"I'm a full-stack software engineer from Nairobi, Kenya. I build and ship web applications end to end with TypeScript, React, Node and Laravel — from product frontends and APIs to integrations and dashboards.\nAlongside that I'm still deeply hands-on with WordPress — themes, plugins and WooCommerce — and I work as a security analyst doing penetration testing and hardening. I also handle the cloud and database infrastructure behind the products I support.","resume":{"tagline":"👋  I'm a full-stack software engineer, security analyst and WordPress specialist.","description":"I build and ship reliable web applications end to end — frontend, backend and infrastructure. Fluent across TypeScript, React, Node and Laravel, still deeply hands-on with WordPress, and experienced in penetration testing and hardening.","experiences":[{"id":"1","dates":"July 2019-September 2023","type":"Full Time","position":"Senior Web Developer","bullets":"Overseeing maintaining websites and web applications, Setting up emails for the company and clients, Handling front-end design for projects. , Gathering user interface and user experience research data. , Collaborate with other teams for projects. , Translation of mock-ups and wireframes into readable code. ,  Integration of front end with back end code. , Troubleshooting website and application-related problems. , Transforming non-responsive sites to adapt to various devices and accessibility compliance. , Handling website migrations to client infrastructure. , API integrations to existing client systems, such as Odoo, Microsoft Dynamics and internal ERPs/HRMs. , Website cleanup and updates for hacked and out-of-date websites.,  Creating backend applications for data collection. , Creating campaign landing pages. ,  Troubleshooting email deliverability issues inside the company and for clients. , Managing companies' computing infrastructure and systems. , Advising clients on security practices post-go-live. , Hardening websites and web applications.,  Formulating and implementing the security policy for the company, Performing pen tests and vulnerability assessments for clients on retainer."},{"id":"d495c23b-4f65-479a-9b8a-cfbc1c089725","dates":"July 2020 - March 2022","type":"Full Time","position":"Frontend Engineer ","bullets":"Responsible for maintaining websites ● Handling front-end design for projects ● Gathering user interface and user experience research data ● Collaborate with other teams for projects ● Translation of mock-ups and wireframes into readable code ● Integration of front end into back end code ● Troubleshooting Website related problems ● Transforming non-responsive sites to adapt to various devices ● Handling website migrations to client infrastructure ● API integrations to existing client systems ● Creating campaign landing pages ● Website cleanup and updates for hacked and out of date websites● Creating backends for data collection ● Managing companies computing infrastructure and systems ● Advising clients on security practices post go live ● Hardening websites and web applications ● Formulating and implementing security policy for the company. ● Performing pen tests and vulnerability assessments for clients on retainer."}],"education":{"universityName":"University of Eldoret","universityDate":"2013-2017","universityPara":"Bachelor of Science, Computer Science"},"languages":["Javascript","HTML5","CSS","C++","PHP"],"frameworks":["React","Typescript","NodeJs","Express","NestJs","Wordpress","Laravel","Arduino","Tailwind"],"others":["Figma","AdobeXD","Photoshop","AWS","Azure"]},"siteUrl":"https://nzaro.netlify.app"}
+{
+    "name": "Nzaro",
+    "headerTaglineOne": "Hello 👋",
+    "headerTaglineTwo": "I'm Samuel Nzaro",
+    "headerTaglineThree": "Software Engineer",
+    "headerTaglineFour": " based in Nairobi, Kenya.",
+    "showCursor": true,
+    "showBlog": true,
+    "darkMode": true,
+    "showResume": true,
+    "socials": [
+        {
+            "id": "1",
+            "title": "Github",
+            "link": "https://github.com/mevolkan"
+        },
+        {
+            "id": "2",
+            "title": "LinkedIn",
+            "link": "https://www.linkedin.com/in/nzaro/"
+        },
+        {
+            "id": "3",
+            "title": "Blog",
+            "link": "https://nzaro.netlify.app/blog"
+        },
+        {
+            "id": "4",
+            "title": "Email",
+            "link": "mailto:nzaro19@gmail.com"
+        }
+    ],
+    "works": [
+        {
+            "id": "6",
+            "title": "Artcaffe Market",
+            "description": "Design & Development",
+            "imageSrc": "artcaffe",
+            "url": "https://web.archive.org/web/20220123115438/https://artcaffemarket.co.ke/",
+            "technologies": "Wordpress, Woocommerce",
+            "year": "2020",
+            "slug": "artcaffe-market",
+            "gallery": [
+                "artcaffe"
+            ],
+            "summary": "Designed and built the e-commerce storefront for Artcaffe Market on WooCommerce. Focused on a fast, mobile-first shopping experience — product catalogue, cart and checkout flows — themed to match a national coffee retail brand.",
+            "tags": [
+                "WordPress",
+                "E-Commerce",
+                "Design"
+            ]
+        },
+        {
+            "id": "fed1ddcb-b692-4b6e-85eb-1b509d3b9a29",
+            "title": "Conserve Global Impact Report 2022",
+            "description": "Web Design & Development",
+            "imageSrc": "impactreport22",
+            "url": "https://conserveglobal.earth/impactreport2022/",
+            "technologies": "Wordpress",
+            "year": "2023",
+            "slug": "conserve-global-impact-report-2022",
+            "gallery": [
+                "impactreport22"
+            ],
+            "summary": "Translated a dense annual impact report into a story-driven WordPress microsite. Emphasised clear information hierarchy, data-driven storytelling and layouts that read well on every screen while keeping the brand's editorial feel.",
+            "tags": [
+                "WordPress",
+                "Design",
+                "Landing page"
+            ]
+        },
+        {
+            "id": "b5b35e3d-168b-4580-bfe2-922fee2eb9f9",
+            "title": "ICPAC",
+            "description": "Frontend Design & Development",
+            "imageSrc": "icpac",
+            "url": "icpac.net",
+            "technologies": "Tailwind CSS",
+            "year": "2018",
+            "slug": "icpac",
+            "gallery": [
+                "icpac"
+            ],
+            "summary": "Led front-end design and development for the IGAD Climate Prediction and Applications Centre. Focused on accessible, structured layouts on Tailwind CSS so time-sensitive climate information could be scanned quickly by regional stakeholders.",
+            "tags": [
+                "Frontend",
+                "Design"
+            ]
+        },
+        {
+            "id": "7545df3a-60b8-421a-a661-806e7fc9632f",
+            "title": "CIC",
+            "description": "Web Design & Development",
+            "imageSrc": "cickenya",
+            "url": "https://cic.co.ke/",
+            "technologies": "Wordpress",
+            "year": "2021",
+            "slug": "cic",
+            "gallery": [
+                "cickenya"
+            ],
+            "summary": "Designed and developed the corporate website for CIC Insurance (Kenya) on WordPress. Restructured information architecture and built a maintainable build that supports a large, evergreen content library.",
+            "tags": [
+                "WordPress",
+                "Corporate"
+            ]
+        },
+        {
+            "id": "fe727695-8649-4803-8bc4-b26d31e04e97",
+            "title": "CIC Group",
+            "description": "Web Design & Development",
+            "imageSrc": "cicgroup",
+            "url": "https://www.cicinsurancegroup.com/",
+            "technologies": "Wordpress",
+            "year": "2021",
+            "slug": "cic-group",
+            "gallery": [
+                "cicgroup"
+            ],
+            "summary": "Built the group-level corporate site for the CIC Insurance Group. Established a consistent design system and component-driven WordPress theme across the wider group's digital presence.",
+            "tags": [
+                "WordPress",
+                "Corporate"
+            ]
+        },
+        {
+            "id": "776269ab-a03b-4d3d-9026-7ff7565f734b",
+            "title": "SBM Union Pay",
+            "description": "Landing Page Design & Development",
+            "imageSrc": "unionpay",
+            "url": "https://web.archive.org/web/20191228201456/https://unionpay.sbmbank.co.ke/",
+            "technologies": "Wordpress",
+            "year": "2019",
+            "slug": "sbm-union-pay",
+            "gallery": [
+                "unionpay"
+            ],
+            "summary": "Shipped a focused landing page for SBM Bank's UnionPay card campaign. A single, conversion-driven page integrating card benefits and sign-up CTAs, built to launch fast and perform on marketing channels.",
+            "tags": [
+                "Landing Page",
+                "Design",
+                "Wordpress"
+            ]
+        },
+        {
+            "id": "b3a3ba3f-f6b7-4c90-9527-1b48ea8a9a08",
+            "title": "PNGME",
+            "description": "Web Design & Development, CRM forms Intergration, Contentful Blogs",
+            "imageSrc": "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60",
+            "url": "https://web.archive.org/web/20221206113417/https://www.pngme.com/",
+            "technologies": "React, Contentful, Storybook, Tailwind",
+            "year": "2022",
+            "slug": "pngme",
+            "gallery": [
+                "https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxzZWFyY2h8MTAyfHxwYXN0ZWx8ZW58MHx8MHw%3D&auto=format&fit=crop&w=400&q=60"
+            ],
+            "summary": "Worked across a SaaS product's marketing and integrations for PNGME — from Contentful-powered documentation and blogs to storybook-driven UI components in React and Tailwind. Covered web design and development plus CRM form integrations.",
+            "tags": [
+                "Frontend",
+                "Design"
+            ]
+        },
+        {
+            "id": "d94fa1fd-793e-42df-8b62-1bda4d05bd07",
+            "title": "ReDSS",
+            "description": "Web Design & Development, Library plugin development, Security hardening",
+            "imageSrc": "redss",
+            "url": "https://www.regionaldss.org/",
+            "technologies": "Wordpress",
+            "year": "2017",
+            "slug": "redss",
+            "gallery": [
+                "redss"
+            ],
+            "summary": "Designed and developed the regional website for ReDSS, including bespoke library plugin development and security hardening. Emphasised fast content management and a stable, well-maintained WordPress foundation.",
+            "tags": [
+                "WordPress",
+                "NGO"
+            ]
+        },
+        {
+            "id": "6afcf5dc-552c-452e-9c04-31b6f2fe0314",
+            "title": "Nakuru Dashboard",
+            "description": "Mapping and UI Development",
+            "imageSrc": "nakuru",
+            "url": "https://nakurudashboard-test.vercel.app/",
+            "technologies": "NextJs, Supabase, Leaflet, Tailwind",
+            "year": "2024",
+            "slug": "nakuru-dashboard",
+            "gallery": [
+                "nakuru"
+            ],
+            "summary": "Built a mapping and UI dashboard for Nakuru using Next.js, Supabase, Leaflet and Tailwind. Turned layered geospatial and resident data into an interactive mapping view for county decision-making.",
+            "tags": [
+                "Frontend",
+                "Mapping"
+            ]
+        },
+        {
+            "id": "71a174a9-35af-4ecd-b671-926ff229c613",
+            "title": "Karibu Camps",
+            "description": "Development",
+            "imageSrc": "karibucamps",
+            "url": "https://karibucamps.com/",
+            "technologies": "Wordpress",
+            "year": "2023",
+            "slug": "karibu-camps",
+            "gallery": [
+                "karibucamps"
+            ],
+            "summary": "Developed a WordPress site for Karibu Camps showcasing safari and camp offerings. Focused on strong imagery, clear booking CTAs and reliable performance across slow connections.",
+            "tags": [
+                "WordPress",
+                "Tours & Travels"
+            ]
+        },
+        {
+            "id": "d7d437f6-53e7-4eaa-9ccc-82557d40de65",
+            "title": "Chajigo",
+            "description": "Development",
+            "imageSrc": "chajigo",
+            "url": "https://chajigo.com/",
+            "technologies": "Wordpress",
+            "year": "2024",
+            "slug": "chajigo",
+            "gallery": [
+                "chajigo"
+            ],
+            "summary": "Developed the Chajigo e-commerce site on WordPress/WooCommerce. Set up a smooth catalogue-to-checkout flow tailored to its market and built for maintainable storefront growth.",
+            "tags": [
+                "WordPress"
+            ]
+        },
+        {
+            "id": "50e9b98e-0fba-4ab6-994e-504055026fae",
+            "title": "Java Buy Local",
+            "description": "Landing page development",
+            "imageSrc": "javabuylocal",
+            "url": "https://javahouseafrica.com/JavaHouseBuyLocal/",
+            "technologies": "Tailwind, PHP",
+            "year": "2024",
+            "slug": "java-buy-local",
+            "gallery": [
+                "javabuylocal"
+            ],
+            "summary": "Built a Tailwind + PHP landing page for Java House's Buy Local campaign, spotlighting homegrown suppliers with an eye-catching, campaign-specific design.",
+            "tags": [
+                "Landing Page"
+            ]
+        },
+        {
+            "id": "04736dcf-1e8a-4652-978a-65793ff18223",
+            "title": "Java House group",
+            "description": "Development",
+            "imageSrc": "javahousegroup",
+            "url": "https://javahousegroup.com",
+            "technologies": "Wordpress",
+            "year": "2024",
+            "slug": "java-house-group",
+            "gallery": [
+                "javahousegroup"
+            ],
+            "summary": "Development",
+            "tags": [
+                "Wordpress",
+                "Corporate"
+            ]
+        },
+        {
+            "id": "25757e4c-3430-4d7e-84cc-ffe87e27b618",
+            "title": "Java House",
+            "description": "Development",
+            "imageSrc": "javahouse",
+            "url": "https://javahouseafrica.com/",
+            "technologies": "Wordpress, PHP",
+            "year": "2024",
+            "slug": "java-house",
+            "gallery": [
+                "javahouse"
+            ],
+            "summary": "Development",
+            "tags": [
+                "Wordpress",
+                "Development"
+            ]
+        },
+        {
+            "id": "94a93d08-0953-4d4d-af87-ed48498e84b0",
+            "title": "Shuga Global",
+            "description": "Development",
+            "imageSrc": "shuga",
+            "url": "https://shuga.global/",
+            "technologies": "Wordpress",
+            "year": "2026",
+            "slug": "shuga-global",
+            "gallery": [
+                "shuga"
+            ],
+            "summary": "Built the WordPress site for Shuga Global, conveying its product offering with strong, purposeful design and clean performance-oriented development.",
+            "tags": [
+                "WordPress"
+            ]
+        },
+        {
+            "id": "f351c2dc-7b2a-4035-860e-abf372b78360",
+            "title": "Respect",
+            "description": "Development",
+            "imageSrc": "respect",
+            "url": "respect.world",
+            "technologies": "Wordpress",
+            "year": "2026",
+            "slug": "respect",
+            "gallery": [
+                "respect"
+            ],
+            "summary": "Developed the WordPress website for the Respect brand, prioritising sharp storytelling and polished responsive layouts.",
+            "tags": [
+                "WordPress",
+                "Corporate"
+            ]
+        },
+        {
+            "id": "7b52a7ee-ae2b-443e-a4e7-6580f061f08b",
+            "title": "Salaam African Bank",
+            "description": "Development",
+            "imageSrc": "salaam",
+            "url": "https://www.banksalaam.com/",
+            "technologies": "Wordpress",
+            "year": "2018",
+            "slug": "salaam-african-bank",
+            "gallery": [
+                "salaam"
+            ],
+            "summary": "Developed the website for Salaam African Bank, restructuring content across German and African audiences into a clear institutional presence.",
+            "tags": [
+                "WordPress",
+                "Corporate"
+            ]
+        },
+        {
+            "id": "89f75e1a-efbf-45c0-929c-862b7c9fd981",
+            "title": "Tingg",
+            "description": "Development",
+            "imageSrc": "tingg",
+            "url": "http://tingg.africa/",
+            "technologies": "Wordpress",
+            "year": "2022",
+            "slug": "tingg",
+            "gallery": [
+                "tingg"
+            ],
+            "summary": "Worked on the WordPress site for Tingg — presenting an African payments platform with clear product messaging and a design tuned for trust and conversion.",
+            "tags": [
+                "WordPress",
+                "Fintech"
+            ]
+        },
+        {
+            "id": "b2da080e-140c-40c0-9aec-902b76cbebfe",
+            "title": "Cellulant",
+            "description": "Development",
+            "imageSrc": "cellulant",
+            "url": "https://web.archive.org/web/20220203190223/https://www.cellulant.io/",
+            "technologies": "Wordpress",
+            "year": "2022",
+            "slug": "cellulant",
+            "gallery": [
+                "cellulant"
+            ],
+            "summary": "Shipped and maintained the WordPress site for African fintech leader Cellulant, keeping messaging and structure aligned with an ambitious, growing brand.",
+            "tags": [
+                "WordPress",
+                "Fintech"
+            ]
+        },
+        {
+            "id": "ba06c2b2-2ce7-4739-b16d-d56adc598746",
+            "title": "Clever",
+            "description": "Development",
+            "imageSrc": "clever",
+            "url": "https://clever.ke/",
+            "technologies": "Wordpress",
+            "year": "2026",
+            "slug": "clever",
+            "tags": [],
+            "summary": ""
+        }
+    ],
+    "projects": [
+        {
+            "id": "1",
+            "title": "Khronos",
+            "description": "Time tracking your way.",
+            "imageSrc": "kronos",
+            "url": "https://kronos.volkan.co.ke/",
+            "status": "Alpha Testing",
+            "slug": "khronos",
+            "gallery": [
+                "kronos"
+            ],
+            "technologies": "",
+            "summary": "Khronos is a personal time-tracking tool in active alpha. It aims to make daily time tracking effortless — capture what you work on and understand where your hours actually go."
+        },
+        {
+            "id": "2",
+            "title": "Word Guard HQ",
+            "description": "Catch and detect your Wordpress Website issues before they become a problem.",
+            "imageSrc": "wordguardhq",
+            "url": "https://wordguardhq.volkan.co.ke/",
+            "status": "Beta Testing",
+            "slug": "word-guard-hq",
+            "gallery": [
+                "wordguardhq"
+            ],
+            "technologies": "",
+            "summary": "Word Guard HQ is a beta service that monitors WordPress sites for issues before they become problems. I'm building tooling to catch updates, security and performance regressions early."
+        }
+    ],
+    "services": [
+        {
+            "id": "sw-apps-001",
+            "title": "Custom Web Applications",
+            "description": "Full-stack engineering with TypeScript, React, Node and Laravel — product frontends, APIs, third-party integrations, internal dashboards and database design, built to production and deployed."
+        },
+        {
+            "id": "wp-dev-001",
+            "title": "WordPress Development",
+            "description": "Custom themes, plugins and WooCommerce stores with clean, maintainable code and performance in mind."
+        },
+        {
+            "id": "wp-care-001",
+            "title": "WordPress Care & Recovery",
+            "description": "Ongoing updates, performance optimisation, backups and monitoring, plus emergency recovery when things go wrong — malware cleanup, hacked-site restoration and broken-site rescue."
+        },
+        {
+            "id": "sec-001",
+            "title": "Security Analyst",
+            "description": "Penetration testing, vulnerability assessments, hardening, security audits and malware cleanup for websites and web applications."
+        },
+        {
+            "id": "devops-001",
+            "title": "Cloud, DevOps & Data",
+            "description": "Cloud infrastructure, deployments and CI/CD on AWS and Azure, plus database setup, migrations and management for the applications I build."
+        }
+    ],
+    "aboutpara": "I'm a full-stack software engineer from Nairobi, Kenya. I build and ship web applications end to end with TypeScript, React, Node and Laravel — from product frontends and APIs to integrations and dashboards.\nAlongside that I'm still deeply hands-on with WordPress — themes, plugins and WooCommerce — and I work as a security analyst doing penetration testing and hardening. I also handle the cloud and database infrastructure behind the products I support.",
+    "resume": {
+        "tagline": "👋  I'm a full-stack software engineer, security analyst and WordPress specialist.",
+        "description": "I build and ship reliable web applications end to end — frontend, backend and infrastructure. Fluent across TypeScript, React, Node and Laravel, still deeply hands-on with WordPress, and experienced in penetration testing and hardening.",
+        "experiences": [
+            {
+                "id": "1",
+                "dates": "July 2019-September 2023",
+                "type": "Full Time",
+                "position": "Senior Web Developer",
+                "bullets": "Overseeing maintaining websites and web applications, Setting up emails for the company and clients, Handling front-end design for projects. , Gathering user interface and user experience research data. , Collaborate with other teams for projects. , Translation of mock-ups and wireframes into readable code. ,  Integration of front end with back end code. , Troubleshooting website and application-related problems. , Transforming non-responsive sites to adapt to various devices and accessibility compliance. , Handling website migrations to client infrastructure. , API integrations to existing client systems, such as Odoo, Microsoft Dynamics and internal ERPs/HRMs. , Website cleanup and updates for hacked and out-of-date websites.,  Creating backend applications for data collection. , Creating campaign landing pages. ,  Troubleshooting email deliverability issues inside the company and for clients. , Managing companies' computing infrastructure and systems. , Advising clients on security practices post-go-live. , Hardening websites and web applications.,  Formulating and implementing the security policy for the company, Performing pen tests and vulnerability assessments for clients on retainer."
+            },
+            {
+                "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
+                "dates": "July 2020 - March 2022",
+                "type": "Full Time",
+                "position": "Frontend Engineer ",
+                "bullets": "Responsible for maintaining websites ● Handling front-end design for projects ● Gathering user interface and user experience research data ● Collaborate with other teams for projects ● Translation of mock-ups and wireframes into readable code ● Integration of front end into back end code ● Troubleshooting Website related problems ● Transforming non-responsive sites to adapt to various devices ● Handling website migrations to client infrastructure ● API integrations to existing client systems ● Creating campaign landing pages ● Website cleanup and updates for hacked and out of date websites● Creating backends for data collection ● Managing companies computing infrastructure and systems ● Advising clients on security practices post go live ● Hardening websites and web applications ● Formulating and implementing security policy for the company. ● Performing pen tests and vulnerability assessments for clients on retainer."
+            }
+        ],
+        "education": {
+            "universityName": "University of Eldoret",
+            "universityDate": "2013-2017",
+            "universityPara": "Bachelor of Science, Computer Science"
+        },
+        "languages": [
+            "Javascript",
+            "HTML5",
+            "CSS",
+            "C++",
+            "PHP"
+        ],
+        "frameworks": [
+            "React",
+            "Typescript",
+            "NodeJs",
+            "Express",
+            "NestJs",
+            "Wordpress",
+            "Laravel",
+            "Arduino",
+            "Tailwind"
+        ],
+        "others": [
+            "Figma",
+            "AdobeXD",
+            "Photoshop",
+            "AWS",
+            "Azure"
+        ]
+    },
+    "siteUrl": "https://nzaro.netlify.app"
+}
