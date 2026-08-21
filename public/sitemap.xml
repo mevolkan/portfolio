@@ -101,6 +101,10 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
+    <loc>https://nzaro.netlify.app/works/unfamiliarflair</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
     <loc>https://nzaro.netlify.app/projects/khronos</loc>
     <changefreq>yearly</changefreq>
   </url>
