@@ -407,41 +407,90 @@
         {
             "id": "1",
             "title": "Kadili",
-            "description": "Time tracking your way.",
-            "imageSrc": "kronos",
+            "description": "Flexible time tracking, reporting and invoicing for freelancers and teams.",
+            "imageSrc": "kadili-home",
             "url": "https://kadili.volkan.co.ke/",
-            "status": "Alpha Testing",
+            "status": "Live",
             "slug": "kadili",
             "gallery": [
-                "kronos"
+                "kadili-home",
+                "kadili-features"
             ],
-            "technologies": "",
-            "summary": "Khronos is a personal time-tracking tool in active alpha. It aims to make daily time tracking effortless — capture what you work on and understand where your hours actually go.",
+            "heroDims": {
+                "width": 2080,
+                "height": 1490
+            },
+            "galleryDims": [
+                {
+                    "width": 2080,
+                    "height": 1490
+                },
+                {
+                    "width": 2080,
+                    "height": 1490
+                }
+            ],
+            "technologies": "Progressive Web App, M-Pesa, Paystack",
+            "summary": "Kadili helps freelancers, consultants, agencies and teams track billable and non-billable time with Stopwatch, Pomodoro and Countdown timers. Organize work by client, project or task, then turn tracked hours into reports, invoices and timesheets with approvals. It supports M-Pesa and Paystack, runs as a Progressive Web App, and offers a 14-day free trial.",
             "year": "2020"
         },
         {
             "id": "2",
             "title": "Word Guard HQ",
-            "description": "Catch and detect your WordPress Website issues before they become a problem.",
+            "description": "WordPress monitoring, security and performance insights in one dashboard.",
             "imageSrc": "wordguardhq",
             "url": "https://wordguardhq.volkan.co.ke/",
-            "status": "Beta Testing",
+            "status": "Private Beta",
             "slug": "word-guard-hq",
             "gallery": [
-                "wordguardhq"
+                "wordguardhq",
+                "wordguardhq-features"
             ],
-            "technologies": "",
-            "summary": "Word Guard HQ is a beta service that monitors WordPress sites for issues before they become problems. I'm building tooling to catch updates, security and performance regressions early.",
+            "heroDims": {
+                "width": 1600,
+                "height": 929
+            },
+            "galleryDims": [
+                {
+                    "width": 1600,
+                    "height": 929
+                },
+                {
+                    "width": 2080,
+                    "height": 1490
+                }
+            ],
+            "technologies": "WordPress, PHP, WPScan, LLM integrations",
+            "summary": "WordGuardHQ is a WordPress-native monitoring service for developers, agencies and site owners. Its plugin streams telemetry every five minutes and combines uptime checks, real-time PHP error capture, core integrity checks, plugin vulnerability lookups, security and performance scans, traffic analytics, malware detection and AI-assisted analysis in a multi-site dashboard. The product is currently in private beta.",
             "year": "2026"
         },
         {
             "id": "bda2dcaf-f16e-47a3-9886-497b895556ca",
             "title": "Wavefront",
-            "description": "Audio management and streaming app",
-            "imageSrc": "wordguard",
+            "description": "A free church audio library for sermons and teaching.",
+            "imageSrc": "wavefront-new-this-week",
             "url": "https://listen.northpointke.org/",
             "slug": "wavefront",
+            "gallery": [
+                "wavefront-new-this-week",
+                "wavefront-series"
+            ],
+            "heroDims": {
+                "width": 2080,
+                "height": 1490
+            },
+            "galleryDims": [
+                {
+                    "width": 2080,
+                    "height": 1490
+                },
+                {
+                    "width": 2080,
+                    "height": 1490
+                }
+            ],
             "technologies": "Laravel",
+            "summary": "North Point Audio makes church sermons and teaching easy to discover and stream. Browse recent or most-played recordings, explore series, search and filter by speaker or type, and listen for free without an account.",
             "year": "2025"
         }
     ],
