@@ -467,7 +467,7 @@
         {
             "id": "bda2dcaf-f16e-47a3-9886-497b895556ca",
             "title": "Wavefront",
-            "description": "A free church audio library for sermons and teaching.",
+            "description": "Audio management and streaming platform powering North Point Audio.",
             "imageSrc": "wavefront-new-this-week",
             "url": "https://listen.northpointke.org/",
             "slug": "wavefront",
@@ -490,7 +490,7 @@
                 }
             ],
             "technologies": "Laravel",
-            "summary": "North Point Audio makes church sermons and teaching easy to discover and stream. Browse recent or most-played recordings, explore series, search and filter by speaker or type, and listen for free without an account.",
+            "summary": "Wavefront is an audio management and streaming platform. North Point Audio uses it to publish and organize church sermons and teaching, letting listeners discover recent or most-played recordings, explore series, search and filter by speaker or type, and listen for free without an account.",
             "year": "2025"
         }
     ],
