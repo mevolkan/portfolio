@@ -1,41 +1,51 @@
-import React, { useEffect, useState } from "react";
-import CustomCursor from "custom-cursor-react";
-import "custom-cursor-react/dist/index.css";
+import { useEffect, useRef } from "react";
 import { useTheme } from "next-themes";
 
 const Cursor = () => {
-  const theme = useTheme();
-  const [mount, setMount] = useState();
-
-  const getCusomColor = () => {
-    if (theme.theme === "dark") {
-      return "#fff";
-    } else if (theme.theme === "light") {
-      return "#000";
-    }
-  };
+  const { resolvedTheme } = useTheme();
+  const cursorRef = useRef(null);
 
   useEffect(() => {
-    setMount(true);
+    const cursor = cursorRef.current;
+
+    const moveCursor = (event) => {
+      cursor.style.setProperty("--cursor-x", `${event.clientX}px`);
+      cursor.style.setProperty("--cursor-y", `${event.clientY}px`);
+      cursor.classList.add("custom-cursor--visible");
+    };
+
+    const handlePointerOver = (event) => {
+      if (event.target instanceof Element && event.target.closest(".link")) {
+        cursor.classList.add("custom-cursor--active");
+      }
+    };
+
+    const handlePointerOut = (event) => {
+      if (
+        !(event.relatedTarget instanceof Element) ||
+        !event.relatedTarget.closest(".link")
+      ) {
+        cursor.classList.remove("custom-cursor--active");
+      }
+    };
+
+    document.addEventListener("pointermove", moveCursor);
+    document.addEventListener("pointerover", handlePointerOver);
+    document.addEventListener("pointerout", handlePointerOut);
+
+    return () => {
+      document.removeEventListener("pointermove", moveCursor);
+      document.removeEventListener("pointerover", handlePointerOver);
+      document.removeEventListener("pointerout", handlePointerOut);
+    };
   }, []);
+
   return (
-    <>
-      {mount && (
-        <CustomCursor
-          targets={[".link"]}
-          customClass="custom-cursor"
-          dimensions={30}
-          fill={getCusomColor()}
-          smoothness={{
-            movement: 0.2,
-            scale: 0.1,
-            opacity: 0.2,
-          }}
-          targetOpacity={0.5}
-          targetScale={2}
-        />
-      )}
-    </>
+    <div
+      ref={cursorRef}
+      className="custom-cursor"
+      style={{ backgroundColor: resolvedTheme === "dark" ? "#fff" : "#000" }}
+    />
   );
 };
 
