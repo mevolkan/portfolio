@@ -66,42 +66,44 @@ const Works = () => {
 
           <div className="grid grid-cols-1 gap-4 mt-10 laptop:mt-16 tablet:grid-cols-2 laptop:grid-cols-3">
             {filtered.map((work) => (
-              <Link key={work.id} href={`/works/${work.slug}`} legacyBehavior>
-                <a className="p-2 overflow-hidden rounded-lg laptop:p-4 link">
-                  <div
-                    className="relative overflow-hidden transition-all duration-300 ease-out rounded-lg"
-                    style={{ height: "240px" }}
-                  >
-                    <Image
-                      alt={work.title}
-                      src={resolveImage(work.imageSrc)}
-                      fill
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                      className="object-cover transition-all duration-300 ease-out hover:scale-110"
-                      style={{ objectFit: "cover" }}
-                    />
+              <Link
+                key={work.id}
+                href={`/works/${work.slug}`}
+                className="p-2 overflow-hidden rounded-lg laptop:p-4 link"
+              >
+                <div
+                  className="relative overflow-hidden transition-all duration-300 ease-out rounded-lg"
+                  style={{ height: "240px" }}
+                >
+                  <Image
+                    alt={work.title}
+                    src={resolveImage(work.imageSrc)}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover transition-all duration-300 ease-out hover:scale-110"
+                    style={{ objectFit: "cover" }}
+                  />
+                </div>
+                <h1 className="mt-4 text-3xl font-medium">{work.title}</h1>
+                <h2 className="text-xl opacity-50">{work.description}</h2>
+                {work.technologies && (
+                  <p className="mt-1 text-sm opacity-60">
+                    {work.technologies} | {work.year}
+                  </p>
+                )}
+                {work.tags && work.tags.length > 0 && (
+                  <div className="flex flex-wrap gap-1 mt-2">
+                    {work.tags.map((t) => (
+                      <span
+                        key={t}
+                        className="px-2 py-0.5 text-xs rounded-full bg-slate-200 dark:bg-slate-800"
+                      >
+                        {t}
+                      </span>
+                    ))}
                   </div>
-                  <h1 className="mt-4 text-3xl font-medium">{work.title}</h1>
-                  <h2 className="text-xl opacity-50">{work.description}</h2>
-                  {work.technologies && (
-                    <p className="mt-1 text-sm opacity-60">
-                      {work.technologies} | {work.year}
-                    </p>
-                  )}
-                  {work.tags && work.tags.length > 0 && (
-                    <div className="flex flex-wrap gap-1 mt-2">
-                      {work.tags.map((t) => (
-                        <span
-                          key={t}
-                          className="px-2 py-0.5 text-xs rounded-full bg-slate-200 dark:bg-slate-800"
-                        >
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                  <span className="link">View details →</span>
-                </a>
+                )}
+                <span className="link">View details →</span>
               </Link>
             ))}
           </div>

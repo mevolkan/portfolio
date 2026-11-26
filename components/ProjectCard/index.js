@@ -30,10 +30,11 @@ const ProjectContent = ({ img, name, description, status }) => (
 const ProjectCard = ({ img, name, description, status, onClick, href }) => {
   if (href) {
     return (
-      <Link href={href} legacyBehavior>
-        <a className="p-2 overflow-hidden rounded-lg laptop:p-4 first:ml-0 link">
-          <ProjectContent img={img} name={name} description={description} status={status} />
-        </a>
+      <Link
+        href={href}
+        className="p-2 overflow-hidden rounded-lg laptop:p-4 first:ml-0 link"
+      >
+        <ProjectContent img={img} name={name} description={description} status={status} />
       </Link>
     );
   }

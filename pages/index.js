@@ -114,8 +114,8 @@ export default function Home() {
         <div className="p-2 mt-10 laptop:mt-30 laptop:p-0" ref={workRef}>
           <div className="flex items-center justify-between">
             <h1 className="text-2xl text-bold">Work.</h1>
-            <Link href="/works" legacyBehavior>
-              <a className="text-sm opacity-50 link">View all →</a>
+            <Link href="/works" className="text-sm opacity-50 link">
+              View all →
             </Link>
           </div>
 
@@ -164,8 +164,11 @@ export default function Home() {
         {/* This button should not go into production */}
         {process.env.NODE_ENV === "development" && (
           <div className="fixed bottom-5 right-5">
-            <Link href="/edit" legacyBehavior>
-              <Button type="primary">Edit Data</Button>
+            <Link
+              href="/edit"
+              className="m-1 rounded-lg bg-black p-1 text-sm text-white transition-all duration-300 ease-out hover:scale-105 hover:text-black laptop:m-2 laptop:p-2 tablet:text-base dark:bg-white dark:text-black"
+            >
+              Edit Data
             </Link>
           </div>
         )}

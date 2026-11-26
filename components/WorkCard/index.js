@@ -30,16 +30,17 @@ const WorkContent = ({ img, name, description, technologies, year }) => (
 const WorkCard = ({ img, name, description, technologies, year, onClick, href }) => {
   if (href) {
     return (
-      <Link href={href} legacyBehavior>
-        <a className="p-2 overflow-hidden rounded-lg laptop:p-4 first:ml-0 link">
-          <WorkContent
-            img={img}
-            name={name}
-            description={description}
-            technologies={technologies}
-            year={year}
-          />
-        </a>
+      <Link
+        href={href}
+        className="p-2 overflow-hidden rounded-lg laptop:p-4 first:ml-0 link"
+      >
+        <WorkContent
+          img={img}
+          name={name}
+          description={description}
+          technologies={technologies}
+          year={year}
+        />
       </Link>
     );
   }

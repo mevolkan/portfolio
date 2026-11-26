@@ -17,29 +17,31 @@ const WorkCarousel = ({ works }) => {
     <div className="relative">
       <div className="grid grid-cols-1 gap-4 tablet:grid-cols-2 laptop:grid-cols-3">
         {visible.map((work) => (
-          <Link key={work.id} href={`/works/${work.slug}`} legacyBehavior>
-            <a className="p-2 overflow-hidden rounded-lg laptop:p-4 link">
-              <div
-                className="relative overflow-hidden transition-all duration-300 ease-out rounded-lg"
-                style={{ height: "220px" }}
-              >
-                <Image
-                  alt={work.title}
-                  src={resolveImage(work.imageSrc)}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-all duration-300 ease-out hover:scale-110"
-                  style={{ objectFit: "cover" }}
-                />
-              </div>
-              <h1 className="mt-4 text-3xl font-medium">{work.title}</h1>
-              <h2 className="text-xl opacity-50">{work.description}</h2>
-              <p className="mt-1 text-sm opacity-60">
-                {work.technologies}
-                {work.year ? ` | ${work.year}` : ""}
-              </p>
-              <span className="link">View details →</span>
-            </a>
+          <Link
+            key={work.id}
+            href={`/works/${work.slug}`}
+            className="p-2 overflow-hidden rounded-lg laptop:p-4 link"
+          >
+            <div
+              className="relative overflow-hidden transition-all duration-300 ease-out rounded-lg"
+              style={{ height: "220px" }}
+            >
+              <Image
+                alt={work.title}
+                src={resolveImage(work.imageSrc)}
+                fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover transition-all duration-300 ease-out hover:scale-110"
+                style={{ objectFit: "cover" }}
+              />
+            </div>
+            <h1 className="mt-4 text-3xl font-medium">{work.title}</h1>
+            <h2 className="text-xl opacity-50">{work.description}</h2>
+            <p className="mt-1 text-sm opacity-60">
+              {work.technologies}
+              {work.year ? ` | ${work.year}` : ""}
+            </p>
+            <span className="link">View details →</span>
           </Link>
         ))}
       </div>
@@ -71,10 +73,8 @@ const WorkCarousel = ({ works }) => {
       )}
 
       <div className="mt-6">
-        <Link href="/works" legacyBehavior>
-          <a className="inline-block text-sm opacity-50 link">
-            View all work →
-          </a>
+        <Link href="/works" className="inline-block text-sm opacity-50 link">
+          View all work →
         </Link>
       </div>
     </div>

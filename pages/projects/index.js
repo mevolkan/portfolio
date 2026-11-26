@@ -29,31 +29,33 @@ const Projects = () => {
       ) : (
         <div className="grid grid-cols-1 gap-4 mt-5 laptop:mt-10 tablet:grid-cols-2 laptop:grid-cols-3">
           {items.map((item) => (
-            <Link key={item.id} href={`/${item.type}s/${item.slug}`} legacyBehavior>
-              <a className="p-2 overflow-hidden rounded-lg laptop:p-4 link">
-                <div
-                  className="relative overflow-hidden transition-all duration-300 ease-out rounded-lg"
-                  style={{ height: "240px" }}
-                >
-                  <Image
-                    alt={item.title}
-                    src={resolveImage(item.imageSrc)}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="object-cover transition-all duration-300 ease-out hover:scale-110"
-                    style={{ objectFit: "cover" }}
-                  />
-                </div>
-                <h1 className="mt-4 text-3xl font-medium">{item.title}</h1>
-                <h2 className="text-xl opacity-50">{item.description}</h2>
-                {item.technologies && (
-                  <p className="mt-1 text-sm opacity-60">
-                    {item.technologies}
-                    {item.year ? ` | ${item.year}` : ""}
-                  </p>
-                )}
-                <span className="link">View details →</span>
-              </a>
+            <Link
+              key={item.id}
+              href={`/${item.type}s/${item.slug}`}
+              className="p-2 overflow-hidden rounded-lg laptop:p-4 link"
+            >
+              <div
+                className="relative overflow-hidden transition-all duration-300 ease-out rounded-lg"
+                style={{ height: "240px" }}
+              >
+                <Image
+                  alt={item.title}
+                  src={resolveImage(item.imageSrc)}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition-all duration-300 ease-out hover:scale-110"
+                  style={{ objectFit: "cover" }}
+                />
+              </div>
+              <h1 className="mt-4 text-3xl font-medium">{item.title}</h1>
+              <h2 className="text-xl opacity-50">{item.description}</h2>
+              {item.technologies && (
+                <p className="mt-1 text-sm opacity-60">
+                  {item.technologies}
+                  {item.year ? ` | ${item.year}` : ""}
+                </p>
+              )}
+              <span className="link">View details →</span>
             </Link>
           ))}
         </div>

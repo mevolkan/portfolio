@@ -74,10 +74,8 @@ const ProjectDetail = ({ item, kind }) => {
       <div className={`container mx-auto mb-10 ${data.showCursor && "cursor-none"}`}>
         <Header isBlog />
         <div className="mt-10">
-          <Link href={basePath} legacyBehavior>
-            <a className="text-sm opacity-50 link">
-              ← All {isWork ? "work" : "projects"}
-            </a>
+          <Link href={basePath} className="text-sm opacity-50 link">
+            ← All {isWork ? "work" : "projects"}
           </Link>
 
           <div className="mt-5">

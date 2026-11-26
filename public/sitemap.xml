@@ -105,11 +105,15 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
-    <loc>https://nzaro.netlify.app/projects/khronos</loc>
+    <loc>https://nzaro.netlify.app/projects/kadili</loc>
     <changefreq>yearly</changefreq>
   </url>
   <url>
     <loc>https://nzaro.netlify.app/projects/word-guard-hq</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://nzaro.netlify.app/projects/wavefront</loc>
     <changefreq>yearly</changefreq>
   </url>
   <url>
